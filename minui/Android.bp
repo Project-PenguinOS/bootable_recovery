@@ -27,6 +27,7 @@ cc_library {
     vendor_available: true,
 
     defaults: [
+        "disable_qti_hooks_defaults",
         "recovery_defaults",
     ],
 
@@ -38,6 +39,7 @@ cc_library {
         "events.cpp",
         "graphics.cpp",
         "graphics_drm.cpp",
+        "graphics_drm_generic.cpp",
         "graphics_fbdev.cpp",
         "resources.cpp",
     ],

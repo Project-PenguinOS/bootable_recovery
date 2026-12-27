@@ -25,7 +25,11 @@
 
 #include <android-base/properties.h>
 
+#ifdef DISABLE_QTI_HOOKS
+#include "graphics_drm_generic.h"
+#else
 #include "graphics_drm.h"
+#endif
 #include "graphics_fbdev.h"
 #include "minui/minui.h"
 
