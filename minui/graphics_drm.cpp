@@ -40,6 +40,8 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef DISABLE_QTI_HOOKS
+
 #include "graphics_drm.h"
 
 #include <errno.h>
@@ -1011,3 +1013,5 @@ MinuiBackendDrm::~MinuiBackendDrm() {
   close(drm_fd);
   drm_fd = -1;
 }
+
+#endif  // DISABLE_QTI_HOOKS
